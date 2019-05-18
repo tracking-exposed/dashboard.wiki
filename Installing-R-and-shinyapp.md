@@ -12,7 +12,7 @@ sudo add-apt-repository 'deb https://cloud.r-project.org/bin/linux/ubuntu bionic
 ```
 ```
 sudo apt-get update
-sudo apt install libssl-dev libcurl4-openssl-dev libxml2-dev
+sudo apt install libclang-dev libssl-dev libcurl4-openssl-dev libxml2-dev
 sudo apt-get install r-base r-base-dev
 ```
 ### Second, you can install Rstudio
