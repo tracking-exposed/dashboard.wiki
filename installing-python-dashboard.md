@@ -1,3 +1,5 @@
+these notes are tested on ubuntu 18.04
+
 ### Install basic Python libraries
 ```
 sudo apt-get install git python3-venv python3-dev python3-tk python3-pip
