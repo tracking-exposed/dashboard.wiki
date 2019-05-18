@@ -1,4 +1,4 @@
-# How to prepare the environment to be use the shiny app?
+these notes are tested on Ubuntu 18.04
 
 ### First, you should install Rbase
 ```
