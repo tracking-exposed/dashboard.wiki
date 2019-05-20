@@ -1,9 +1,9 @@
 To download you summary data, use
 `
-python3 src/summary.py --token yourtokenhere
+python3 src/download.py --token yourtokenhere
 `
 
-To get info on the status of your extension data, use
+To log the status of data collection for your token, use
 `
 python3 src/status.py --token yourtokenhere
 `
@@ -11,7 +11,7 @@ python3 src/status.py --token yourtokenhere
 Use `--help` to get more info on the arguments you can use.
 
 If you have a configuration file, then try
-`python3 src/summary.py -c config/yourname`
+`python3 src/download.py -c config/yourname`
 or `python3 src/status.py -c config/yourname`
 
 ### Configuration Notes
@@ -20,8 +20,6 @@ or `python3 src/status.py -c config/yourname`
 * `token` = the fbtrex Token mandatory to retrieve data. 
 * `config` = specify a configuration file (like the one created with wizard.py)
 * `path` = default save path (must be a writable directory)
-* `no-csv` = does not output a csv
-* `json` = outputs json data (too)
 * `amount` = amount of entries to fetch from api
 * `skip` = amount of entries to skip
 
