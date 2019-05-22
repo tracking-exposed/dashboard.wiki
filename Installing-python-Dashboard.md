@@ -1,5 +1,6 @@
-these notes are tested on ubuntu 18.04
-in ubuntu 16.04 you will need to install python 3.5.3 or later to use altair (on notebooks)
+IMPORTANT:
+These notes are tested on ubuntu 18.04. <br>
+In ubuntu 16.04 you will need to install python 3.5.3 or later to use _altair_ (on notebooks).
 
 ### Install basic Python libraries
 ```
