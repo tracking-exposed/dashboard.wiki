@@ -115,3 +115,33 @@ python3 src/combine.py --sources dataset/sources/ --users dataset/users/ --start
                         string of the exact displayname for the second source
 
 ```
+
+## venn.py
+In the context of the [EU19 initiative](https://eu19.tracking.exposed), we want to be able to compare the differences between different user bubbles or groups of users bubbles. This script generates venn diagrams in svg format. Remember to make sure the the amount of data you pull from the API with `-a\--amount` is enough to cover the same timeframe that is being covered by the fbCRAWL output files in `--sources`. It outputs a venn diagram image as an svg file in the folder outputs.
+
+#### Example
+`
+python3 src/venn.py --sources dataset/sources/ --start 2019-05-15 --end 2019-05-20 -s1 ABC.es -s2 eldiario.es --user1 token1 --user2 token2 --amount 4000
+
+`
+where token1 and token2 are hexadecimal strings (fbTREX tokens).
+
+#### Arguments
+
+```
+  -h, --help            show this help message and exit
+  -p PATH, --path PATH  path to save to (default "outputs")
+  --start START         start date for harmonizer. default is a week ago
+  -e END, --end END     end date for harmonizer. default is tomorrow.
+  --sources SOURCES     directory containing ONLY csv files from FBcrawl, used
+                        to merge with user data
+  --user1 USER1         token for user 1 that you want to compare
+  --user2 USER2         token for user 2 that you want to compare
+  -s1 SOURCE1, --source1 SOURCE1
+                        string of the exact displayName for the first source
+  -s2 SOURCE2, --source2 SOURCE2
+                        string of the exact displayName for the second source
+  -a AMOUNT, --amount AMOUNT
+                        amount of entries to fetch from API
+
+```
