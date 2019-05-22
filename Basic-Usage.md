@@ -22,7 +22,8 @@ or
 `python3 src/download.py -c config/JohnDoe -a 1000`
 
 #### Arguments
-```  -h, --help            show this help message and exit
+```  
+  -h, --help            show this help message and exit
   -n NAME, --name NAME  name for your facebook profile
   -t TOKEN, --token TOKEN
                         token of your fbtrex user
