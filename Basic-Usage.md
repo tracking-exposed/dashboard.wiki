@@ -89,3 +89,29 @@ python3 src/info.py --c JohnDoe --top 20 --wordcloud -a 3600
   --top TOP             number of top sources to retrieve
   --wordcloud           creates a wordcloud and opens it
 ```
+
+## combine.py
+In the context of the [EU19 initiative](https://eu19.tracking.exposed), we want to analyze how the posts of two main sources of information (for example, of two politically opposite mainstream media pages in a country) are being served and get propagated across different users. This script outputs a "combined" csv file that can be used in this specific analysis. Please remember that this script needs a folder with different `download.py` outputs (`--users`) as well another folder (`--sources`) with the outputs of fbCRAWL (you can google it or search for it in github) for the specific sources. The csv files are being aggregated automatically, but you should make sure that the timeframe of each user and each source is consistent, and then trim the data with the `--start` and `--end` arguments. Also, it is mandatory for the script to work properly to **include the exact name of the sources as displayed on Facebook** (not the @username) with `-s1` and `-s2` arguments. See the example for more details.
+
+#### Example
+`
+python3 src/combine.py --sources dataset/sources/ --users dataset/users/ --start 2019-05-06 --end 2019-05-14 s1 ABC.es -s2 eldiario.es 
+`
+
+#### Arguments
+
+```
+  -h, --help            show this help message and exit
+  -p PATH, --path PATH  path to save to (default "outputs")
+  --start START         start date for harmonizer. default is a week ago
+  -e END, --end END     end date for harmonizer. default is tomorrow.
+  --sources SOURCES     directory containing ONLY csv files from FBcrawl, used
+                        to merge with user data
+  --users USERS         directory containing ONLY csv files from fbtrex, used
+                        to merge with user data
+  -s1 SOURCE1, --source1 SOURCE1
+                        string of the exact displayname for the first source
+  -s2 SOURCE2, --source2 SOURCE2
+                        string of the exact displayname for the second source
+
+```
