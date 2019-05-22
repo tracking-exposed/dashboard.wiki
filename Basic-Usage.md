@@ -64,11 +64,28 @@ python3 src/status.py -c config/JohnDoe
 ```
 
 ## info.py
-To get useful informations about your own user and you usage of facebook.
+To get useful information about your own user and you usage of Facebook. It retrieves the time-frame of the data you have pulled from the API, the total time you spent on Facebook during that time-frame, your top sources of information, the percentage of sponsored posts, the estimate of the time you spent watching ads, and the most seen posts. Optionally, it produces a _wordcloud_ of based on the text of the posts you have seen.
 
 #### Example
 `
 python3 src/info.py --token yourtokenhere
 `
-
+or 
+`
+python3 src/info.py --c JohnDoe --top 20 --wordcloud -a 3600
+`
 #### Arguments
+```
+  -h, --help            show this help message and exit
+  -n NAME, --name NAME  name for your facebook profile
+  -t TOKEN, --token TOKEN
+                        token of your fbtrex user
+  -c CONFIG, --config CONFIG
+                        config file path
+  -p PATH, --path PATH  path to save to (default "outputs")
+  -a AMOUNT, --amount AMOUNT
+                        amount of entries to fetch from api
+  --skip SKIP           amount of entries to skip
+  --top TOP             number of top sources to retrieve
+  --wordcloud           creates a wordcloud and opens it
+```
