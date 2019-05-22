@@ -122,8 +122,8 @@ In the context of the [EU19 initiative](https://eu19.tracking.exposed), we want 
 #### Example
 `
 python3 src/venn.py --sources dataset/sources/ --start 2019-05-15 --end 2019-05-20 -s1 ABC.es -s2 eldiario.es --user1 token1 --user2 token2 --amount 4000
-
 `
+<br>
 where token1 and token2 are hexadecimal strings (fbTREX tokens).
 
 #### Arguments
