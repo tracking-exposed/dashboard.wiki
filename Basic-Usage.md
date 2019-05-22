@@ -38,20 +38,30 @@ or
   -a AMOUNT, --amount AMOUNT
                         amount of entries (posts seen) to fetch from api
   --skip SKIP           amount of entries (posts seen) to skip
-  --api-source API_SOURCE
-                        Choose among: summary or stats.
 ```
 
 ## status.py
-To log the status of data collection for your token.
+To log the status of data collection for a token. This is meant to be used in the context of _synthetic_ data extraction with Facebook profiles that make use of the _autoscroll_ script. It should be used along with crontab to produce .log files in the output folder. It logs parser errors, downtime(s) and other issues, such as low post collection.
 
 #### Example
 `
 python3 src/status.py --token yourtokenhere
 `
-
+or 
+`
+python3 src/status.py -c config/JohnDoe
+`
 #### Arguments
 
+```
+  -h, --help            show this help message and exit
+  -n NAME, --name NAME  name for your facebook profile
+  -t TOKEN, --token TOKEN
+                        token of your fbtrex user
+  -c CONFIG, --config CONFIG
+                        config file path
+  -p PATH, --path PATH  path to save to (default "outputs")
+```
 
 ## info.py
 To get useful informations about your own user and you usage of facebook.
