@@ -145,3 +145,18 @@ where token1 and token2 are hexadecimal strings (fbTREX tokens).
                         amount of entries to fetch from API
 
 ```
+
+## Ipython Notebooks
+
+After you installed notebook (included in requirements.txt) you should be able to navigate to the dashboard folder and start the notebook (if you installed the dependencies in virtualenv remember to activate it first!!!):
+```
+cd path/to/dashboard/
+jupyter notebook
+```
+This command will launch a browser web page, from which you can open the notebooks.
+
+#### start.ipynb
+This script gives a panoramic of what can be done with the fbTREX data. It is being expanded constantly and gives you a rapid introduction to the functions developed in the package. To run the script properly, enter your token in the empty variable of the first cell. Then press "run all". If a graph or output is not shown properly, you can re-run the single cell. Add your cells and make your own experiments!
+
+#### view_combined.ipynb
+This script visualizes the output of `combine.py`, so you will need to run that script first and copy the path of the output file. To run this script, enter the path to the combined.csv file in the empty variable of the first cell. An interactive visualization will pop up. You can add cells and make your own experiments with altairs declarative visualizations.
