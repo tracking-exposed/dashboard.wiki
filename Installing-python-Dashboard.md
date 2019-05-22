@@ -1,10 +1,10 @@
 these notes are tested on ubuntu 18.04
+in ubuntu 16.04 you will need to install python 3.5.3 or later to use altair (on notebooks)
 
 ### Install basic Python libraries
 ```
 sudo apt-get install git python3-venv python3-dev python3-tk python3-pip
 ```
-Note: You need python 3.5.3+ to use altair
 
 ### Git clone
 ```
