@@ -146,6 +146,33 @@ where token1 and token2 are hexadecimal strings (fbTREX tokens).
 
 ```
 
+## semantic.py
+This script analyzes the semantics of the posts seen on facebook by a specific user `token`, and retrieves either a csv file with the top labels appeared in the selected dataframe, or a wordcloud.
+
+#### Example
+`
+python3 src/semantic.py -c config/JohnDoe -a 800 --wordcloud
+`
+
+#### Arguments
+
+```
+  -h, --help            show this help message and exit
+  -n NAME, --name NAME  name for your facebook profile
+  -t TOKEN, --token TOKEN
+                        token of your fbtrex user
+  -c CONFIG, --config CONFIG
+                        config file path
+  -p PATH, --path PATH  path to save to (default "outputs")
+  -a AMOUNT, --amount AMOUNT
+                        amount of entries to fetch from api
+  --skip SKIP           amount of entries to skip
+  --top TOP             integer of top labels to get
+  --no-csv              do not create a csv
+  --wordcloud           generate a wordcloud
+
+```
+
 ## Ipython Notebooks
 
 After you installed notebook (included in requirements.txt) you should be able to navigate to the dashboard folder and start the notebook (if you installed the dependencies in virtualenv remember to activate it first!!!):
