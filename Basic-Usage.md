@@ -12,7 +12,8 @@
 
 You have to create the files manually. The files are stored in the folder config and must be called from the folder with the option `-c config/filename`. The default format is ArgParse format: `--arg value` for each line,for example `--name JohnDoe`. Config files should contain at least a value for `--token`. For each user, a separate file should be created. It can contain the values of `name`, `token` and `path` (default savepath).<br>If you create the config files yourself, you can refer to this page for the full description of valid syntax: https://pypi.org/project/ConfigArgParse/
 Example:
-```--name JohnDoe
+```
+--name JohnDoe
 --token abfbc56478cfa6857af7857899c86f8f99f960a96
 --path /home/ubuntu/dashboard/outputs/johnny/
 ```
