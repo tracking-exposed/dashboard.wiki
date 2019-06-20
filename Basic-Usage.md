@@ -14,7 +14,8 @@ You have to create the files manually. The files are stored in the folder config
 Example:
 ```--name JohnDoe
 --token abfbc56478cfa6857af7857899c86f8f99f960a96
---path /home/ubuntu/dashboard/outputs/johnny/```
+--path /home/ubuntu/dashboard/outputs/johnny/
+```
 
 ## download.py
 The file download.py allows to download a specified subset of the data available for a specific token, and outputs a csv or json in the outputs folder by default. Default amount of posts retrieved is 400. This datasets are to be used with other visualization scripts (so you don't have to download your data each the time). There is a 10 minutes cache on the API so if you don't see the data you are looking for just wait or delete the `.apicache` folder.
