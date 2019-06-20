@@ -179,6 +179,42 @@ python3 src/semantic.py -c config/JohnDoe -a 800 --wordcloud
 
 ```
 
+## youtube.py
+This script downloads the data from ytTREX APIs: personal, last, video and related. `--last` returns the last 60 contributions received by the community. It is cached for 2 minutes, the first request after cache expires would define the next 60. `--personal` download personal data with your ID, must specify a token for your ytTREX user which can be retrieved by clicking on your extension icon. `--video` takes the id from a YouTube url, e.g.(https://www.youtube.com/watch?v=)4-VLmhQSzr8, and returns data containing all the different related videos observed when the same videoId have been watched by ytTREX contributors. Maximum 110 evidences are returned. `--related RELATED` takes the id from a YouTube url, and retrieves data about all the times a videoId was in the related list of other videos, so you can see where videoId was suggested.
+
+#### Example
+```
+python3 src/youtube.py --personal 7498595af879785b0c50875c087f5a50f50a
+python3 src/youtube.py --last
+python3 src/youtube.py --video dQw4w9WgXcQ --related dQw4w9WgXcQ --last
+```
+
+#### Arguments
+
+```
+  -h, --help            show this help message and exit
+  -p PATH, --path PATH  path to save to (default "outputs")
+  --no-csv              do not create a csv, creates a json instead
+  --personal PERSONAL   download personal data with your ID, must specify a
+                        token for your ytTREX user which can be retrieved by
+                        clicking on your extension icon.
+  --last                the last 60 contributions received by the community.
+                        It is cached for 2 minutes, the first request after
+                        cache expires would define the next 60.
+  --video VIDEO         it takes the id from a YouTube url, e.g.
+                        (https://www.youtube.com/watch?v=)4-VLmhQSzr8, and
+                        returns data containing all the different related
+                        videos observed when the same videoId have been
+                        watched by ytTREX contributors. Maximum 110 evidences
+                        are returned.
+  --related RELATED     it takes the id from a YouTube url, and retrieves data
+                        about all the times a videoId was in the related list
+                        of other videos, so you can see where videoId was
+                        suggested.
+
+```
+
+
 ## Ipython Notebooks
 
 After you installed notebook (included in requirements.txt) you should be able to navigate to the dashboard folder and start the notebook (if you installed the dependencies in virtualenv remember to activate it first!!!):
