@@ -1,10 +1,15 @@
 IMPORTANT:
-These notes are tested on ubuntu 18.04. <br>
-In ubuntu 16.04 you will need to install python 3.5.3 or later to use _altair_ (on notebooks).
+These notes have been tested on both Ubuntu 18.04 and Fedora 31. <br>
+In Ubuntu 16.04 you will need to install python 3.5.3 or later to use _altair_ (on notebooks).
 
 ### Install basic Python libraries
+If you are using Ubuntu, run the following command:
 ```
 sudo apt-get install git python3-venv python3-dev python3-tk python3-pip
+```
+If you are using Fedora, run the following command:
+```
+pip3 install virtualenv jupyter --user
 ```
 
 ### Git clone
